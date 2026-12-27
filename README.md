@@ -18,12 +18,7 @@ Explore how sunlight, energy use and storage fit together.
 ## Run locally
 Open `index.html` in a modern browser.
 
-## Deploy to GitHub Pages
-1. Create a GitHub repository.
-2. Upload `index.html` to the repository root.
-3. Open **Settings → Pages**.
-4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
-5. Open the published Pages URL shown by GitHub.
+
 
 ## Notes
 This is an educational simulation. Tool outputs are illustrative and are not professional, engineering, environmental or financial advice.
